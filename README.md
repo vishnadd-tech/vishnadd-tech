@@ -1,4 +1,4 @@
- Hi, I'm a Mathematics Educator & Research Enthusiast 👋
+ Hi, I'm a Mathematics Educator & Research Enthusiast 
 
 Welcome to my GitHub profile!
 
